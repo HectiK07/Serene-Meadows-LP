@@ -1,0 +1,660 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Serene Meadows Estate - Premium luxury residential apartments with world-class amenities">
+    <title>Serene Meadows Estate | Premium Luxury Living</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header id="header" class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <h1>Serene Meadows</h1>
+                    <span class="logo-tagline">Estate</span>
+                </div>
+                <nav class="nav" id="nav">
+                    <a href="#overview" class="nav-link">Overview</a>
+                    <a href="#configuration" class="nav-link">Configuration</a>
+                    <a href="#amenities" class="nav-link">Amenities</a>
+                    <a href="#gallery" class="nav-link">Gallery</a>
+                    <a href="#location" class="nav-link">Location</a>
+                    <a href="#contact" class="nav-link">Contact</a>
+                </nav>
+                <div class="header-buttons">
+                    <button class="cta-btn cta-outline header-cta" onclick="openContactModal()">Enquire Now</button>
+                    <button class="cta-btn cta-primary header-cta" onclick="openContactModal()">Download Brochure</button>
+                </div>
+                <button class="mobile-menu-toggle" id="mobileMenuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-slider">
+            <div class="hero-slide active" style="background-image: url('https://images.unsplash.com/photo-1760643451158-d848ba9e9b1d');"></div>
+            <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1761158494764-bbf2a2e2a70d');"></div>
+            <div class="hero-slide" style="background-image: url('https://images.pexels.com/photos/23932604/pexels-photo-23932604.jpeg');"></div>
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="container hero-container">
+            <div class="hero-content">
+                <span class="hero-subtitle fade-in">Where Luxury Meets Nature</span>
+                <h1 class="hero-title fade-in-delay-1">Serene Meadows Estate</h1>
+                <p class="hero-description fade-in-delay-2">Experience the perfect blend of contemporary architecture and natural tranquility. Your dream home awaits in the heart of serenity.</p>
+                <div class="hero-cta-group fade-in-delay-3">
+                    <button class="cta-btn cta-primary" onclick="openContactModal()">Schedule a Visit</button>
+                    <button class="cta-btn cta-secondary" onclick="downloadBrochure()">Download Brochure</button>
+                </div>
+                <div class="hero-stats fade-in-delay-4">
+                    <div class="stat-item">
+                        <span class="stat-number">5+ Acres</span>
+                        <span class="stat-label">Lush Landscape</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">200+</span>
+                        <span class="stat-label">Luxury Apartments</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">25+</span>
+                        <span class="stat-label">Premium Amenities</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="slider-controls">
+            <button class="slider-btn prev" onclick="changeSlide(-1)">&#10094;</button>
+            <button class="slider-btn next" onclick="changeSlide(1)">&#10095;</button>
+        </div>
+        <div class="slider-dots">
+            <span class="dot active" onclick="currentSlide(0)"></span>
+            <span class="dot" onclick="currentSlide(1)"></span>
+            <span class="dot" onclick="currentSlide(2)"></span>
+        </div>
+    </section>
+
+    <!-- Overview Section -->
+    <section class="section overview" id="overview">
+        <div class="container">
+            <div class="section-header center">
+                <span class="section-subtitle">Welcome Home</span>
+                <h2 class="section-title">Your Gateway to Premium Living</h2>
+                <p class="section-description">Serene Meadows Estate redefines luxury living with its perfect blend of modern architecture, world-class amenities, and strategic location.</p>
+            </div>
+            <div class="highlights-grid">
+                <div class="highlight-card">
+                    <div class="highlight-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
+                    </div>
+                    <h3>Modern Architecture</h3>
+                    <p>Contemporary design with spacious layouts, large windows, and premium finishes throughout.</p>
+                </div>
+                <div class="highlight-card">
+                    <div class="highlight-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                    </div>
+                    <h3>Strategic Location</h3>
+                    <p>Perfectly situated with excellent connectivity to business hubs, schools, and entertainment zones.</p>
+                </div>
+                <div class="highlight-card">
+                    <div class="highlight-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+                    </div>
+                    <h3>Value Investment</h3>
+                    <p>High ROI potential in a rapidly developing area with excellent appreciation prospects.</p>
+                </div>
+                <div class="highlight-card">
+                    <div class="highlight-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.42 4.58a5.4 5.4 0 0 0-7.65 0l-.77.78-.77-.78a5.4 5.4 0 0 0-7.65 0C1.46 6.7 1.33 10.28 4 13l8 8 8-8c2.67-2.72 2.54-6.3.42-8.42z"></path></svg>
+                    </div>
+                    <h3>Lifestyle Amenities</h3>
+                    <p>25+ world-class amenities designed to elevate your lifestyle and wellbeing.</p>
+                </div>
+            </div>
+            <div class="cta-center">
+                <button class="cta-btn cta-primary" onclick="openContactModal()">Book Your Dream Home</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Configuration Section -->
+    <section class="section configuration" id="configuration">
+        <div class="container">
+            <div class="section-header center">
+                <span class="section-subtitle">Choose Your Space</span>
+                <h2 class="section-title">Apartment Configurations</h2>
+                <p class="section-description">Thoughtfully designed apartments to suit every lifestyle and family size</p>
+            </div>
+            <div class="config-grid">
+                <div class="config-card">
+                    <div class="config-badge">Most Popular</div>
+                    <div class="config-header">
+                        <h3>1 BHK</h3>
+                        <span class="config-subtitle">Compact Luxury</span>
+                    </div>
+                    <div class="config-size">650 - 750 sq.ft</div>
+                    <ul class="config-features">
+                        <li>1 Bedroom with Ensuite</li>
+                        <li>Spacious Living & Dining</li>
+                        <li>Modern Kitchen</li>
+                        <li>Balcony with Garden View</li>
+                    </ul>
+                    <div class="config-price">Starting at ₹45 Lakhs*</div>
+                    <button class="cta-btn cta-outline" onclick="viewFloorPlan('1bhk')">View Floor Plan</button>
+                </div>
+                <div class="config-card featured">
+                    <div class="config-badge">Best Value</div>
+                    <div class="config-header">
+                        <h3>2 BHK</h3>
+                        <span class="config-subtitle">Perfect Family Home</span>
+                    </div>
+                    <div class="config-size">1050 - 1250 sq.ft</div>
+                    <ul class="config-features">
+                        <li>2 Bedrooms with Ensuites</li>
+                        <li>Large Living & Dining Area</li>
+                        <li>Modular Kitchen with Utility</li>
+                        <li>2 Balconies</li>
+                    </ul>
+                    <div class="config-price">Starting at ₹78 Lakhs*</div>
+                    <button class="cta-btn cta-primary" onclick="viewFloorPlan('2bhk')">View Floor Plan</button>
+                </div>
+                <div class="config-card">
+                    <div class="config-badge">Premium</div>
+                    <div class="config-header">
+                        <h3>3 BHK</h3>
+                        <span class="config-subtitle">Spacious Elegance</span>
+                    </div>
+                    <div class="config-size">1450 - 1650 sq.ft</div>
+                    <ul class="config-features">
+                        <li>3 Bedrooms with Ensuites</li>
+                        <li>Expansive Living & Dining</li>
+                        <li>Premium Kitchen with Pantry</li>
+                        <li>3 Balconies + Utility Area</li>
+                    </ul>
+                    <div class="config-price">Starting at ₹1.05 Crores*</div>
+                    <button class="cta-btn cta-outline" onclick="viewFloorPlan('3bhk')">View Floor Plan</button>
+                </div>
+            </div>
+            <p class="pricing-note">*Prices are subject to change. Contact us for latest pricing and offers.</p>
+        </div>
+    </section>
+
+    <!-- Amenities Section -->
+    <section class="section amenities" id="amenities">
+        <div class="container">
+            <div class="section-header center">
+                <span class="section-subtitle">Elevate Your Lifestyle</span>
+                <h2 class="section-title">World-Class Amenities</h2>
+                <p class="section-description">Every amenity designed to enhance your living experience</p>
+            </div>
+            <div class="amenities-showcase">
+                <div class="amenity-feature large" style="background-image: url('https://images.pexels.com/photos/24461272/pexels-photo-24461272.jpeg');">
+                    <div class="amenity-overlay">
+                        <h3>Indoor Swimming Pool</h3>
+                        <p>Temperature-controlled luxury pool with modern facilities</p>
+                    </div>
+                </div>
+                <div class="amenity-feature" style="background-image: url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48');">
+                    <div class="amenity-overlay">
+                        <h3>State-of-the-Art Gym</h3>
+                        <p>Latest equipment & personal trainers</p>
+                    </div>
+                </div>
+                <div class="amenity-feature" style="background-image: url('https://images.unsplash.com/photo-1536745511564-a5fa6e596e7b');">
+                    <div class="amenity-overlay">
+                        <h3>Outdoor Pool & Deck</h3>
+                        <p>Relaxation area with loungers</p>
+                    </div>
+                </div>
+            </div>
+            <div class="amenities-grid">
+                <div class="amenity-item">
+                    <div class="amenity-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><path d="m21 21-4.35-4.35"></path></svg>
+                    </div>
+                    <h4>Clubhouse</h4>
+                    <p>Multi-purpose community space for events</p>
+                </div>
+                <div class="amenity-item">
+                    <div class="amenity-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M2 12h20"></path></svg>
+                    </div>
+                    <h4>Children's Play Area</h4>
+                    <p>Safe & fun outdoor play zones</p>
+                </div>
+                <div class="amenity-item">
+                    <div class="amenity-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path></svg>
+                    </div>
+                    <h4>Landscaped Gardens</h4>
+                    <p>Lush green spaces & walking paths</p>
+                </div>
+                <div class="amenity-item">
+                    <div class="amenity-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                    </div>
+                    <h4>Jogging Track</h4>
+                    <p>Dedicated fitness track around premises</p>
+                </div>
+                <div class="amenity-item">
+                    <div class="amenity-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path></svg>
+                    </div>
+                    <h4>24/7 Security</h4>
+                    <p>CCTV surveillance & security staff</p>
+                </div>
+                <div class="amenity-item">
+                    <div class="amenity-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2" ry="2"></rect><rect x="9" y="9" width="6" height="6"></rect></svg>
+                    </div>
+                    <h4>Power Backup</h4>
+                    <p>100% power backup for all units</p>
+                </div>
+                <div class="amenity-item">
+                    <div class="amenity-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg>
+                    </div>
+                    <h4>Yoga & Meditation</h4>
+                    <p>Dedicated wellness center</p>
+                </div>
+                <div class="amenity-item">
+                    <div class="amenity-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><line x1="9" y1="3" x2="9" y2="21"></line></svg>
+                    </div>
+                    <h4>Multipurpose Court</h4>
+                    <p>Tennis, basketball & badminton</p>
+                </div>
+            </div>
+            <div class="cta-center">
+                <button class="cta-btn cta-primary" onclick="openContactModal()">View More Amenities</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="section gallery" id="gallery">
+        <div class="container">
+            <div class="section-header center">
+                <span class="section-subtitle">Visual Showcase</span>
+                <h2 class="section-title">Experience the Lifestyle</h2>
+                <p class="section-description">Take a virtual tour of our stunning interiors and spaces</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item" onclick="openGallery(0)">
+                    <img src="https://images.unsplash.com/photo-1738168251394-9241984c8292" alt="Elegant Living Room">
+                    <div class="gallery-overlay">
+                        <span>Living Room</span>
+                    </div>
+                </div>
+                <div class="gallery-item" onclick="openGallery(1)">
+                    <img src="https://images.unsplash.com/photo-1738168246881-40f35f8aba0a" alt="Modern Living Space">
+                    <div class="gallery-overlay">
+                        <span>Contemporary Design</span>
+                    </div>
+                </div>
+                <div class="gallery-item" onclick="openGallery(2)">
+                    <img src="https://images.unsplash.com/photo-1668089677938-b52086753f77" alt="Master Bedroom">
+                    <div class="gallery-overlay">
+                        <span>Master Bedroom</span>
+                    </div>
+                </div>
+                <div class="gallery-item" onclick="openGallery(3)">
+                    <img src="https://images.unsplash.com/photo-1600489000125-0345b89df4a6" alt="Bedroom Interior">
+                    <div class="gallery-overlay">
+                        <span>Bedroom Suite</span>
+                    </div>
+                </div>
+                <div class="gallery-item" onclick="openGallery(4)">
+                    <img src="https://images.unsplash.com/photo-1738168273959-952fdc961991" alt="Living Space">
+                    <div class="gallery-overlay">
+                        <span>Living Area</span>
+                    </div>
+                </div>
+                <div class="gallery-item" onclick="openGallery(5)">
+                    <img src="https://images.unsplash.com/photo-1738168279272-c08d6dd22002" alt="Dining Area">
+                    <div class="gallery-overlay">
+                        <span>Dining Space</span>
+                    </div>
+                </div>
+            </div>
+            <div class="cta-center">
+                <button class="cta-btn cta-outline">View Full Gallery</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location Section -->
+    <section class="section location" id="location">
+        <div class="container">
+            <div class="section-header center">
+                <span class="section-subtitle">Perfect Connectivity</span>
+                <h2 class="section-title">Prime Location Advantage</h2>
+                <p class="section-description">Strategically located with excellent connectivity to key destinations</p>
+            </div>
+            <div class="location-grid">
+                <div class="location-info">
+                    <h3>Excellent Connectivity</h3>
+                    <div class="connectivity-list">
+                        <div class="connectivity-item">
+                            <div class="connectivity-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+                            </div>
+                            <div>
+                                <strong>Metro Station</strong>
+                                <p>2 km - 5 minutes drive</p>
+                            </div>
+                        </div>
+                        <div class="connectivity-item">
+                            <div class="connectivity-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>
+                            </div>
+                            <div>
+                                <strong>IT Parks & Business Hubs</strong>
+                                <p>5-8 km - Easy commute</p>
+                            </div>
+                        </div>
+                        <div class="connectivity-item">
+                            <div class="connectivity-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
+                            </div>
+                            <div>
+                                <strong>Premium Schools</strong>
+                                <p>1-3 km - Walking distance</p>
+                            </div>
+                        </div>
+                        <div class="connectivity-item">
+                            <div class="connectivity-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"></path></svg>
+                            </div>
+                            <div>
+                                <strong>Multi-Specialty Hospitals</strong>
+                                <p>3 km - Quick access</p>
+                            </div>
+                        </div>
+                        <div class="connectivity-item">
+                            <div class="connectivity-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                            </div>
+                            <div>
+                                <strong>Shopping Malls</strong>
+                                <p>4 km - Entertainment & retail</p>
+                            </div>
+                        </div>
+                        <div class="connectivity-item">
+                            <div class="connectivity-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg>
+                            </div>
+                            <div>
+                                <strong>Major Highway</strong>
+                                <p>1.5 km - Seamless connectivity</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="location-map">
+                    <div class="map-placeholder">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                        <p>Strategic Location</p>
+                        <button class="cta-btn cta-outline" onclick="viewMap()">View on Map</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="section testimonials">
+        <div class="container">
+            <div class="section-header center">
+                <span class="section-subtitle">What Our Residents Say</span>
+                <h2 class="section-title">Happy Homeowners</h2>
+                <p class="section-description">Real experiences from our satisfied residents</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                    </div>
+                    <p class="testimonial-text">"Moving to Serene Meadows was the best decision for our family. The amenities are world-class, and the community is wonderful. It truly feels like a home!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">RS</div>
+                        <div>
+                            <strong>Rajesh Sharma</strong>
+                            <span>2 BHK Owner</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                    </div>
+                    <p class="testimonial-text">"The location is perfect for my daily commute, and the apartment design is absolutely stunning. The attention to detail in every corner is remarkable."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">PK</div>
+                        <div>
+                            <strong>Priya Kapoor</strong>
+                            <span>3 BHK Owner</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                    </div>
+                    <p class="testimonial-text">"Excellent investment value! The builder's reputation and the project quality exceeded our expectations. Highly recommend to anyone looking for premium living."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">AM</div>
+                        <div>
+                            <strong>Anil Mehta</strong>
+                            <span>1 BHK Owner</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <span class="section-subtitle">Get In Touch</span>
+                    <h2 class="section-title">Ready to Find Your Dream Home?</h2>
+                    <p class="section-description">Fill in your details and our team will contact you within 24 hours</p>
+                    <div class="contact-details">
+                        <div class="contact-detail-item">
+                            <div class="contact-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                            </div>
+                            <div>
+                                <strong>Phone</strong>
+                                <p>+91 98765 43210</p>
+                            </div>
+                        </div>
+                        <div class="contact-detail-item">
+                            <div class="contact-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                            </div>
+                            <div>
+                                <strong>Email</strong>
+                                <p>info@serenemeadows.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-detail-item">
+                            <div class="contact-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                            </div>
+                            <div>
+                                <strong>Visit Us</strong>
+                                <p>Serene Meadows Estate<br>Green Valley Road, Whitefield<br>Bangalore - 560066</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper">
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Full Name *</label>
+                            <input type="text" id="name" name="name" required placeholder="Enter your full name">
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number *</label>
+                            <input type="tel" id="phone" name="phone" required placeholder="+91 XXXXX XXXXX">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" required placeholder="your.email@example.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="config">Interested In</label>
+                            <select id="config" name="config">
+                                <option value="">Select Configuration</option>
+                                <option value="1bhk">1 BHK</option>
+                                <option value="2bhk">2 BHK</option>
+                                <option value="3bhk">3 BHK</option>
+                                <option value="any">Not Decided</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="4" placeholder="Any specific requirements or questions?"></textarea>
+                        </div>
+                        <button type="submit" class="cta-btn cta-primary full-width">Get Exclusive Offer</button>
+                        <p class="form-note">By submitting, you agree to our privacy policy</p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Serene Meadows Estate</h3>
+                    <p>Your gateway to premium luxury living. Experience the perfect blend of modern architecture and natural serenity.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="Facebook">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Instagram">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Twitter">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"/></svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="LinkedIn">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#overview">Overview</a></li>
+                        <li><a href="#configuration">Configuration</a></li>
+                        <li><a href="#amenities">Amenities</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#location">Location</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <ul class="footer-links">
+                        <li>Phone: +91 98765 43210</li>
+                        <li>Email: info@serenemeadows.com</li>
+                        <li>Address: Green Valley Road</li>
+                        <li>Whitefield, Bangalore - 560066</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Legal</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms & Conditions</a></li>
+                        <li><a href="#">RERA Registration</a></li>
+                        <li>RERA No: PR/XX/XXXX/XXXXX</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Serene Meadows Estate. All rights reserved. Designed with excellence.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Contact Modal -->
+    <div id="contactModal" class="modal">
+        <div class="modal-content">
+            <span class="modal-close" onclick="closeContactModal()">&times;</span>
+            <h3>Enquire Now</h3>
+            <p>Fill in your details and our team will contact you shortly</p>
+            <form id="modalForm" class="modal-form">
+                <input type="text" name="name" placeholder="Full Name *" required>
+                <input type="tel" name="phone" placeholder="Phone Number *" required pattern="[0-9]{10}">
+                <input type="email" name="email" placeholder="Email Address *" required>
+                <select name="config">
+                    <option value="">Interested In</option>
+                    <option value="1bhk">1 BHK</option>
+                    <option value="2bhk">2 BHK</option>
+                    <option value="3bhk">3 BHK</option>
+                    <option value="site-visit">Schedule Site Visit</option>
+                    <option value="brochure">Download Brochure</option>
+                </select>
+                <button type="submit" class="cta-btn cta-primary full-width">Submit Enquiry</button>
+                <p class="form-note">By submitting, you agree to our privacy policy</p>
+            </form>
+        </div>
+    </div>
+
+    <!-- Gallery Modal -->
+    <div id="galleryModal" class="modal gallery-modal">
+        <span class="modal-close" onclick="closeGalleryModal()">&times;</span>
+        <div class="gallery-modal-content">
+            <img id="galleryModalImg" src="" alt="Gallery Image">
+            <button class="gallery-nav prev" onclick="navigateGallery(-1)">&#10094;</button>
+            <button class="gallery-nav next" onclick="navigateGallery(1)">&#10095;</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    
+    <!-- Sticky Floating CTAs -->
+    <div class="floating-cta-container">
+        <button class="floating-cta enquire-btn" onclick="openContactModal()" title="Enquire Now">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+            <span>Enquire</span>
+        </button>
+        <button class="floating-cta brochure-btn" onclick="openContactModal()" title="Download Brochure">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+            <span>Brochure</span>
+        </button>
+    </div>
+</body>
+</html>
